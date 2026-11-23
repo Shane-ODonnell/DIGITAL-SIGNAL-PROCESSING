@@ -1,0 +1,10 @@
+%Lab B 
+
+
+%https://uk.mathworks.com/help/signal/ug/introduction-to-filter-designer.html.
+
+%part 1 IIR filters
+
+%task 1 design an IIR FILTER
+%minimum order, stable low pass butterworth filter with 
+%fp 1.5kHzand fs 

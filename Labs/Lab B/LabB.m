@@ -1,0 +1,13 @@
+%Lab B 
+
+
+%https://uk.mathworks.com/help/signal/ug/introduction-to-filter-designer.html.
+
+%part 1 IIR filters
+
+%task 1 design an IIR FILTER
+%minimum order, stable low pass butterworth filter with 
+%fpb 1.5kHzand fsb 2.5kHz
+%fs = 8 khz
+%attenuation 1 dB @ PB  & @ SB = 60 dB
+
