@@ -56,3 +56,4 @@ ylabel('Magnitude');
 title('DFT of melody');
 grid on;
 xlim([-600 600]); %zoom in to distinguish individual notes
+

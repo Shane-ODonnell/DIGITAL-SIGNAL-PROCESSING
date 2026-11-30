@@ -43,3 +43,17 @@ start = [0 1 2 3 4 5];    %start time of each note
 music = createMusic(d,note,fs,start);
 
 sound(music,fs); %play melody
+
+%% Task 5 - Observing a melody
+
+[X,f] = my_FFT(music,fs); %compute DFT of melody
+
+%plot frequency spectrum of the 6 notes
+figure;
+plot(f,abs(X));
+xlabel('Frequency (Hz)');
+ylabel('Magnitude');
+title('DFT of melody');
+grid on;
+xlim([-600 600]); %zoom in to distinguish individual notes
+
