@@ -21,3 +21,10 @@
     Hd = design(h, 'butter', 'MatchExactly', match);
     
     % [EOF]
+
+    %filterDesigner
+
+    %% Part 1 - Task 3
+    %min order 8
+    
+
