@@ -19,9 +19,31 @@
 MSE = mean((clean-corrupt).^2)
 
 % Listen to recordings (low volume)
-sound(clean, Fs);
+%sound(clean, Fs); pause(11); clear sound;
+%sound(corrupt, Fs);
+%pause(11);
+%clear sound;
+
+Hd_IIR = SpeechIIR();
+IIR_filtered = Hd_IIR(corrupt);
+
+MSE_IIR = mean((clean-IIR_filtered).^2)
+
+sound(IIR_filtered,Fs); % very barelt the corruption is still audible
 pause(11);
 clear sound;
-sound(corrupt, Fs);
-pause(11);
-clear sound;
+
+% FIR filter
+Hd_FIR = SpeechFIR();
+FIR_filtered = Hd_FIR(corrupt);
+
+% Remove the 200-sample FIR delay
+FIR_aligned = FIR_filtered(201:end);
+
+% Calculate MSE
+MSE_FIR = mean((clean(1:end-200)-FIR_aligned).^2)
+
+% Listen to FIR output
+sound(FIR_aligned,Fs);
+
+ % still very barelt the corruption is still audible. might be a lil worse
