@@ -47,3 +47,4 @@ MSE_FIR = mean((clean(1:end-200)-FIR_aligned).^2)
 sound(FIR_aligned,Fs);
 
  % still very barelt the corruption is still audible. might be a lil worse
+ %on second listen the second is likelz better
