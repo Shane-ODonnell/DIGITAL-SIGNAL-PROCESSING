@@ -11,3 +11,17 @@
 %fs = 8 khz
 %attenuation 1 dB @ PB  & @ SB = 60 dB
 
+%% Part 3 - Task 1
+[clean, Fs] = audioread('SpeechClean.wav');
+[corrupt, Fs] = audioread('SpeechCorrupted.wav');
+
+% Calculate Mean Square Error
+MSE = mean((clean-corrupt).^2)
+
+% Listen to recordings (low volume)
+sound(clean, Fs);
+pause(11);
+clear sound;
+sound(corrupt, Fs);
+pause(11);
+clear sound;
